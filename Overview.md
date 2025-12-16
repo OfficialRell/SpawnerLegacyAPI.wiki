@@ -1,8 +1,9 @@
 # About:
 
 **SpawnerLegacy** is a premium plugin that allows server owners to add custom spawners to their servers.<br>
-***
-Major features the plugin provides:
+<br>
+## Features:
+
 *  spawner upgrades:
 * * range - distance of how far a player must be for the spawner to start spawning
 * * delay - time between each spawner summoning
@@ -31,4 +32,18 @@ Major features the plugin provides:
 * spawner shops:
 * * buy shop - allow players to purchase spawners
 * * sell shop - allow players to sell their spawners
+
+## Files
+
+* configuration.yml - contains all main settings
+* language.yml - contains all plugin texts
+* requirements.yml - define and modify spawner spawn conditions
+* shop.yml - contains settings for buy and sell shops
+* layouts.yml - contains settings for GUI layout and item lore order
+* tools.yml - define custom tools (crowbar)
+* modifiers.yml - define custom spawner modifiers that players can apply to spawners in-game
+* metadata.yml - define spawner metadata to spawn custom entities (currently only for items)
+
+## Permissions
+
 
