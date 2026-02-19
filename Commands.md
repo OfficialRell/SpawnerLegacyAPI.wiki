@@ -12,7 +12,7 @@ These commands can be accessed by all players.
 
 # Operator commands
 
-Server operators with **/spawnerlegacy** command (**/sl** for short) can manipulate with the plugin.
+Server operators with **/spawnerlegacy** command _(/sl for short)_ can manipulate with the plugin.
 
 ### /sl give
 
@@ -90,7 +90,7 @@ Lets you view, validate and remove player and natural spawner locations.
 > world - world to clear<br>
 > #all - clear in all worlds<br>
 > limit:interval:<br>
-> > starts a timer that clears _limit_ amount of spawner every _interval_ ticks, this is useful if you want to remove all spawners in batches to not impact the server performance, as this will force load chunks (note, that it will only remove spawners that were once loaded, any newly generated chunks with spawners after the times has ended will not be cleared)
+> > starts a timer that clears _limit_ amount of spawner every _interval_ ticks, this is useful if you want to remove all spawners in batches to not impact the server performance, as this will force load chunks (note, that it will only remove spawners that were once loaded, any newly generated chunks with spawners after the times has ended will not be cleared)<br>
 > > Example: 100:20 - clears 100 spawners every 1 second
 
 ### /sl active
