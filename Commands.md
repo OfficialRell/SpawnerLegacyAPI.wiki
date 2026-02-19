@@ -2,13 +2,13 @@
 
 These commands can be accessed by all players.
 
-### /spawnershop:
-* /spawnershop buy - for players to buy spawners
-* /spawnershop sell - for players to sell spawners
-### /spawnerdrops - for players to get back spawner drops that were not given to them due to their inventory being full
-### /spawnerlocations - to view all placed spawners
-### /spawnertrust - for players to manage their trusted player list for their owned spawner
-### /spawnercraft - for players to open the spawner crafting nemu
+* /spawnershop:
+* * /spawnershop buy - for players to buy spawners
+* * /spawnershop sell - for players to sell spawners
+* /spawnerdrops - for players to get back spawner drops that were not given to them due to their inventory being full
+* /spawnerlocations - to view all placed spawners
+* /spawnertrust - for players to manage their trusted player list for their owned spawner
+* /spawnercraft - for players to open the spawner crafting nemu
 
 # Operator commands
 
