@@ -109,6 +109,10 @@ spawnerlegacy.natural.bypass.interact:
 spawnerlegacy.natural.bypass.upgrading:
 > description: Allow players to bypass natural spawner upgrading cancelation<br>
 > default: false
+
+spawnerlegacy.allow.*:
+> description: Allow players to manipulate a specific spawner type<br>
+> default: true<br>
      
 spawnerlegacy.breaking.allow.*:
 > description: Allow players to break a specific spawner type<br>
