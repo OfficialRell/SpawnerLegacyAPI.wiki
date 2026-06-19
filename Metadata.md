@@ -1,5 +1,7 @@
 # Spawner Metadata
 
+Metadata can be configured in `metadata.yml` file.
+
 Spawner metadata is configured under two sections:
 
 - `Item-spawners.values`: metadata that can be applied to items only
