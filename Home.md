@@ -44,4 +44,4 @@
 * tools.yml - define custom tools (crowbar)
 * modifiers.yml - define custom spawner modifiers that players can apply to spawners in-game
 * crafting.yml - define custom spawner crafting recipes that player can craft (/spawnercraft)
-* metadata.yml - define spawner metadata to spawn custom entities (currently only for items)
+* metadata.yml - define spawner metadata to spawn custom entities
