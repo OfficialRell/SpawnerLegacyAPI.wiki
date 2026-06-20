@@ -584,6 +584,103 @@ value: true
 
 ---
 
+## Trait - effect
+
+```yaml
+traits:
+- trait: effect
+  potion: speed
+  duration: 200
+  amplifier: 2
+  ambient: false
+  particles: true
+  icon: false
+```
+
+Applies a potion effect to the spawned entity.
+
+### Options
+
+```yaml
+potion: speed
+```
+
+Potion effect to apply.
+
+List of all potion effects:
+- speed
+- slowness
+- haste
+- mining_fatigue
+- strength
+- instant_health
+- instant_damage
+- jump_boost
+- nausea
+- regeneration
+- resistance
+- fire_resistance
+- water_breathing
+- invisibility
+- blindness
+- night_vision
+- hunger
+- weakness
+- poison
+- wither
+- health_boost
+- absorption
+- saturation
+- glowing
+- levitation
+- luck
+- unluck
+- slow_falling
+- conduit_power
+- dolphins_grace
+- bad_omen
+- hero_of_the_village
+- darkness
+- trial_omen
+- raid_omen
+- wind_charged
+- weaving
+- oozing
+- infested
+- breath_of_the_nautilus
+
+```yaml
+duration: 200
+```
+
+Effect duration in ticks.
+
+```yaml
+amplifier: 2
+```
+
+Strength of the effect. Starts at 1.
+
+```yaml
+ambient: false
+```
+
+Whether the effect is ambient.
+
+```yaml
+particles: true
+```
+
+Whether the effect omits particles.
+
+```yaml
+icon: false
+```
+
+Whether the effect shows an icon.
+
+---
+
 ## Trait - invulnerable
 
 ```yaml
