@@ -703,8 +703,6 @@ traits:
 
 Sets whether the entity is invulnerable.
 
-***Optional*** - Default: `false`
-
 ### Options
 
 ```yaml
@@ -713,6 +711,8 @@ value: true
 
 - `true`: invulnerable
 - `false`: vulnerable
+
+***Optional*** - Default: `false`
 
 ---
 
