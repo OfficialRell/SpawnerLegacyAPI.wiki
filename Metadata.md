@@ -388,7 +388,7 @@ Built-in values:
 chance: 25
 ```
 
-***Optional*** Default: `100`
+***Optional*** - Default: `100`
 
 Chance for the trait to attempt applying to each entity.
 
@@ -402,7 +402,7 @@ This is read as an integer percentage value.
 limit: 2
 ```
 
-***Optional*** Default: `unlimited`
+***Optional*** - Default: `unlimited`
 
 Maximum number of successful applications for that trait during one execution.
 
@@ -442,7 +442,7 @@ then:
   trigger: success
 ```
 
-***Optional*** Default: `always`
+***Optional*** - Default: `always`
 
 Controls which entities from the parent trait are passed into the chained traits.
 
@@ -567,6 +567,7 @@ traits:
 ```
 
 Makes an entity baby or adult.
+***Optional*** - Default: `false`
 
 ### Options
 
@@ -654,30 +655,35 @@ duration: 200
 ```
 
 Effect duration in ticks.
+***Optional*** - Default: `100`
 
 ```yaml
 amplifier: 2
 ```
 
 Strength of the effect. Starts at 1.
+***Optional*** - Default: `1`
 
 ```yaml
 ambient: false
 ```
 
 Whether the effect is ambient.
+***Optional*** - Default: `false`
 
 ```yaml
 particles: true
 ```
 
 Whether the effect omits particles.
+***Optional*** - Default: `true`
 
 ```yaml
 icon: false
 ```
 
 Whether the effect shows an icon.
+***Optional*** - Default: `true`
 
 ---
 
@@ -690,6 +696,7 @@ traits:
 ```
 
 Sets whether the entity is invulnerable.
+***Optional*** - Default: `false`
 
 ### Options
 
@@ -732,6 +739,8 @@ Controls whether the custom name is visible.
 - `true`: always visible
 - `false`: hidden unless the player is looking at it
 
+***Optional*** - Default: `false`
+
 ---
 
 ## Trait - silent
@@ -752,6 +761,8 @@ value: true
 
 - `true`: silent
 - `false`: not silent
+
+***Optional*** - Default: `false`
 
 ---
 
