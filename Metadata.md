@@ -567,6 +567,7 @@ traits:
 ```
 
 Makes an entity baby or adult.
+
 ***Optional*** - Default: `false`
 
 ### Options
@@ -655,6 +656,7 @@ duration: 200
 ```
 
 Effect duration in ticks.
+
 ***Optional*** - Default: `100`
 
 ```yaml
@@ -662,6 +664,7 @@ amplifier: 2
 ```
 
 Strength of the effect. Starts at 1.
+
 ***Optional*** - Default: `1`
 
 ```yaml
@@ -669,6 +672,7 @@ ambient: false
 ```
 
 Whether the effect is ambient.
+
 ***Optional*** - Default: `false`
 
 ```yaml
@@ -676,6 +680,7 @@ particles: true
 ```
 
 Whether the effect omits particles.
+
 ***Optional*** - Default: `true`
 
 ```yaml
@@ -683,6 +688,7 @@ icon: false
 ```
 
 Whether the effect shows an icon.
+
 ***Optional*** - Default: `true`
 
 ---
@@ -696,6 +702,7 @@ traits:
 ```
 
 Sets whether the entity is invulnerable.
+
 ***Optional*** - Default: `false`
 
 ### Options
