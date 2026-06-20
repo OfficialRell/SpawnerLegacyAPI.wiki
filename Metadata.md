@@ -129,7 +129,7 @@ The list cannot be empty.
 
 ---
 
-## Item weight
+### Item weight
 
 ```yaml
 weight: 1
@@ -141,7 +141,7 @@ This is read as an integer.
 
 ---
 
-## Item amount
+### Item amount
 
 ```yaml
 amount: 1
@@ -334,44 +334,16 @@ applicable:
 
 ***Optional***
 
-Controls which spawner types can use this entity metadata.
+Defines to which spawner types this metadata can be applied.
+
+Options:
+- `list`: List of spawner types used by the applicability filter
+- `exclude`:
+  - `false` or omitted: only the listed types are allowed
+  - `true`: the listed types are blocked, all others are allowed
+
 
 If omitted, empty, or fully invalid, the metadata is treated as applicable to any type.
-
----
-
-### List
-
-```yaml
-applicable:
-  list:
-  - ZOMBIE
-  - HUSK
-```
-
-***Optional***
-
-List of spawner types used by the applicability filter.
-
-Only valid spawner types are kept.
-
-If all values are invalid or the list is empty, the metadata applies to all types.
-
----
-
-### Exclude
-
-```yaml
-applicable:
-  exclude: false
-```
-
-***Optional***
-
-Controls how `applicable.list` is interpreted.
-
-- `false` or omitted: only the listed types are allowed
-- `true`: the listed types are blocked, all others are allowed
 
 ---
 
@@ -410,7 +382,7 @@ Built-in values:
 
 ---
 
-## Chance
+### Chance
 
 ```yaml
 chance: 25
@@ -424,7 +396,7 @@ This is read as an integer percentage value.
 
 ---
 
-## Limit
+### Limit
 
 ```yaml
 limit: 2
@@ -445,7 +417,7 @@ The limit is checked against successful applications, not just attempts.
 
 ---
 
-## Chained traits
+### Chained traits
 
 ```yaml
 then:
@@ -463,7 +435,7 @@ The child traits only run on entities selected by the trigger.
 
 ---
 
-## Chained trait trigger
+#### Chained trait trigger
 
 ```yaml
 then:
@@ -488,7 +460,7 @@ Trigger values:
 
 ---
 
-## Chained trait list
+#### Chained trait list
 
 ```yaml
 then:
@@ -503,7 +475,9 @@ If this list is empty or invalid, the chain is ignored.
 
 ---
 
-# Trait - attribute
+# List of all traits and their configuration
+
+## Trait - attribute
 
 ```yaml
 traits:
@@ -514,7 +488,7 @@ traits:
 
 Changes one attribute on the spawned entity.
 
-## Options
+### Options
 
 ```yaml
 attribute: scale
@@ -577,14 +551,14 @@ All shift values:
 
 If invalid, the trait fails to load.
 
-## Notes
+### Notes
 
 - This only succeeds on entities that support the selected attribute.
 - When changing health, the plugin also updates the entity’s current health to match the new base value, with a minimum of `0.01`.
 
 ---
 
-# Trait - baby
+## Trait - baby
 
 ```yaml
 traits:
@@ -594,7 +568,7 @@ traits:
 
 Makes an entity baby or adult.
 
-## Options
+### Options
 
 ```yaml
 value: true
@@ -603,14 +577,14 @@ value: true
 - `true`: set as baby
 - `false`: set as adult
 
-## Notes
+### Notes
 
 - This only succeeds on ageable entities.
 - On unsupported entities, the trait runs but does not succeed.
 
 ---
 
-# Trait - invulnerable
+## Trait - invulnerable
 
 ```yaml
 traits:
@@ -620,7 +594,7 @@ traits:
 
 Sets whether the entity is invulnerable.
 
-## Options
+### Options
 
 ```yaml
 value: true
@@ -631,7 +605,7 @@ value: true
 
 ---
 
-# Trait - named
+## Trait - named
 
 ```yaml
 traits:
@@ -642,7 +616,7 @@ traits:
 
 Sets the entity custom name.
 
-## Options
+### Options
 
 ```yaml
 name: "<ff0000>Elite %type%"
@@ -663,7 +637,7 @@ Controls whether the custom name is visible.
 
 ---
 
-# Trait - silent
+## Trait - silent
 
 ```yaml
 traits:
@@ -673,7 +647,7 @@ traits:
 
 Sets whether the entity is silent.
 
-## Options
+### Options
 
 ```yaml
 value: true
@@ -684,7 +658,7 @@ value: true
 
 ---
 
-# Trait - transform
+## Trait - transform
 
 ```yaml
 traits:
@@ -694,7 +668,7 @@ traits:
 
 Replaces the spawned entity with a new entity of another spawner type.
 
-## Options
+### Options
 
 ```yaml
 to: WITHER_SKELETON
@@ -706,9 +680,7 @@ If invalid, the trait fails to load.
 
 ---
 
-# Chained trait configuration
-
-Any trait can chain into more traits using `then`.
+# Example trait configuration
 
 ```yaml
 traits:
@@ -721,7 +693,9 @@ traits:
     traits:
     - trait: attribute
       attribute: scale
-      value: "*0.5"
+      value: '*0.5'
     - trait: silent
       value: true
 ```
+
+**Explanation:** When an entity spawns it has a 25% chance to be transformed into a Wither Skeleton and scaled half its size and set silent.
