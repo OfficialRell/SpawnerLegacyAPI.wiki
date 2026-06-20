@@ -45,20 +45,20 @@ Every option that uses `<global item key>` you must use an existing global item 
 
 ---
 
-## `Item-spawners.default-value`
+## Item spawner default value
 
 ```yaml
 Item-spawners:
   default-value: <item metadata key>
 ```
 
-This must match an existing key inside `Item-spawners.values`.
+This must match an existing key under `Item-spawners.values`.
 
 If the configured value is invalid, the plugin falls back to its internal default metadata.
 
 ---
 
-## `Item-spawners.values.<key>`
+## Item spawner configuration
 
 ```yaml
 Item-spawners:
@@ -67,11 +67,11 @@ Item-spawners:
       ...
 ```
 
-`<<item metadata key>>` is the item metadata ID used by the plugin.
+`<item metadata key>` is the item metadata name used by the plugin.
 
 ---
 
-## `display.name`
+## Display name
 
 ```yaml
 display:
@@ -90,7 +90,7 @@ If omitted or empty, default display name is used.
 
 ---
 
-## `display.inside`
+## Spawner inside display
 
 ```yaml
 display:
@@ -112,7 +112,7 @@ If omitted or invalid, no custom inside display is applied.
 
 ---
 
-## `list`
+## Item metadata weighted item list
 
 ```yaml
 list:
@@ -129,7 +129,7 @@ The list cannot be empty.
 
 ---
 
-## `list.<global item key>.weight`
+## Item weight
 
 ```yaml
 weight: 1
@@ -141,7 +141,7 @@ This is read as an integer.
 
 ---
 
-## `list.<global item key>.amount`
+## Item amount
 
 ```yaml
 amount: 1
@@ -186,7 +186,7 @@ Global-items:
 
 ---
 
-## `Global-items.<key>`
+## Global item configuration
 
 ```yaml
 Global-items:
@@ -198,7 +198,7 @@ Defines one reusable item entry.
 
 ---
 
-## `material`
+## Material
 
 ```yaml
 material: DIAMOND
@@ -210,7 +210,7 @@ If invalid, the global item fails to load.
 
 ---
 
-## `name`
+## Name
 
 ```yaml
 name: "<#00ffff>Custom Item"
@@ -224,7 +224,7 @@ If omitted or empty, the item has no custom name.
 
 ---
 
-## `lore`
+## Lore
 
 ```yaml
 lore:
@@ -240,7 +240,7 @@ If omitted, the item has no lore.
 
 ---
 
-## `enchantments`
+## Enchantments
 
 ```yaml
 enchantments:
@@ -261,7 +261,7 @@ If an enchantment name or level is invalid, the global item fails to load.
 
 ---
 
-## `model`
+## Model data
 
 ```yaml
 model: 0
@@ -309,7 +309,7 @@ Entity-spawners:
 
 ---
 
-## `Entity-spawners.values.<entity metadata key>`
+## Entity spawner value configuration
 
 ```yaml
 Entity-spawners:
@@ -322,7 +322,7 @@ Defines one entity metadata entry.
 
 ---
 
-## `applicable`
+## Applicable type list
 
 ```yaml
 applicable:
@@ -340,7 +340,7 @@ If omitted, empty, or fully invalid, the metadata is treated as applicable to an
 
 ---
 
-## `applicable.list`
+### List
 
 ```yaml
 applicable:
@@ -359,7 +359,7 @@ If all values are invalid or the list is empty, the metadata applies to all type
 
 ---
 
-## `applicable.exclude`
+### Exclude
 
 ```yaml
 applicable:
@@ -375,12 +375,14 @@ Controls how `applicable.list` is interpreted.
 
 ---
 
-## `traits`
+## Entity traits
 
 ```yaml
 traits:
 - trait: silent
   value: true
+- trait: named
+  ...
 ```
 
 Defines trait operations that are applied to spawned entities.
@@ -389,7 +391,7 @@ Must be a list of trait entries.
 
 ---
 
-## `trait`
+## Trait configuration
 
 ```yaml
 - trait: silent
@@ -408,7 +410,7 @@ Built-in values:
 
 ---
 
-## `chance`
+## Chance
 
 ```yaml
 chance: 25
@@ -422,7 +424,7 @@ This is read as an integer percentage value.
 
 ---
 
-## `limit`
+## Limit
 
 ```yaml
 limit: 2
@@ -443,7 +445,7 @@ The limit is checked against successful applications, not just attempts.
 
 ---
 
-## `then`
+## Chained traits
 
 ```yaml
 then:
@@ -461,7 +463,7 @@ The child traits only run on entities selected by the trigger.
 
 ---
 
-## `then.trigger`
+## Chained trait trigger
 
 ```yaml
 then:
@@ -486,7 +488,7 @@ Trigger values:
 
 ---
 
-## `then.traits`
+## Chained trait list
 
 ```yaml
 then:
@@ -501,7 +503,7 @@ If this list is empty or invalid, the chain is ignored.
 
 ---
 
-# Trait: `attribute`
+# Trait - attribute
 
 ```yaml
 traits:
@@ -513,8 +515,6 @@ traits:
 Changes one attribute on the spawned entity.
 
 ## Options
-
-### `attribute`
 
 ```yaml
 attribute: scale
@@ -562,8 +562,6 @@ List of all attributes:
 
 If the attribute is invalid, the trait fails to load.
 
-### `value`
-
 ```yaml
 value: '*0.5'
 ```
@@ -586,7 +584,7 @@ If invalid, the trait fails to load.
 
 ---
 
-# Trait: `baby`
+# Trait - baby
 
 ```yaml
 traits:
@@ -598,8 +596,6 @@ Makes an entity baby or adult.
 
 ## Options
 
-### `value`
-
 ```yaml
 value: true
 ```
@@ -609,12 +605,12 @@ value: true
 
 ## Notes
 
-- This only succeeds on `Ageable` entities.
+- This only succeeds on ageable entities.
 - On unsupported entities, the trait runs but does not succeed.
 
 ---
 
-# Trait: `invulnerable`
+# Trait - invulnerable
 
 ```yaml
 traits:
@@ -626,8 +622,6 @@ Sets whether the entity is invulnerable.
 
 ## Options
 
-### `value`
-
 ```yaml
 value: true
 ```
@@ -637,7 +631,7 @@ value: true
 
 ---
 
-# Trait: `named`
+# Trait - named
 
 ```yaml
 traits:
@@ -650,8 +644,6 @@ Sets the entity custom name.
 
 ## Options
 
-### `name`
-
 ```yaml
 name: "<ff0000>Elite %type%"
 ```
@@ -659,8 +651,6 @@ name: "<ff0000>Elite %type%"
 The name applied to the entity.
 
 You can use `%type%` placeholder to include the formatted spawner type.
-
-### `visible`
 
 ```yaml
 visible: true
@@ -673,7 +663,7 @@ Controls whether the custom name is visible.
 
 ---
 
-# Trait: `silent`
+# Trait - silent
 
 ```yaml
 traits:
@@ -685,8 +675,6 @@ Sets whether the entity is silent.
 
 ## Options
 
-### `value`
-
 ```yaml
 value: true
 ```
@@ -696,7 +684,7 @@ value: true
 
 ---
 
-# Trait: `transform`
+# Trait - transform
 
 ```yaml
 traits:
@@ -707,8 +695,6 @@ traits:
 Replaces the spawned entity with a new entity of another spawner type.
 
 ## Options
-
-### `to`
 
 ```yaml
 to: WITHER_SKELETON
