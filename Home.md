@@ -1,6 +1,6 @@
 # About:
 
-**{\color{orange}SpawnerLegacy}** is a premium plugin that allows server owners to add custom spawners to their servers.<br>
+**${\color{orange}SpawnerLegacy}$** is a premium plugin that allows server owners to add custom spawners to their servers.<br>
 <br>
 ## Features:
 
