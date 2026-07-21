@@ -26,7 +26,10 @@
 * `stack`:
 * * checks the spawner stack size.
 * * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
-* * example: `stack: '>15'` (only apply to spawners with stack size greater than 15).
+* * example:
+```yaml
+stack: '>15' # only apply to spawners with stack size greater than 15
+```
 * `tags`:
 * * list of spawner tags the filter will apply to.
 * * `#any` means any tagged spawner.
@@ -42,7 +45,10 @@
 * `upgrade-level`:
 * * checks total upgrade level with a comparison.
 * * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
-* * example: `upgrade-level: '>=5'` (only apply to spawners with total upgrade level greater than or equal to 5).
+* * example:
+```yaml
+upgrade-level: '>=5' # only apply to spawners with total upgrade level greater than or equal to 5
+```
 * upgrades.<upgrade>:
 * * checks individual upgrade levels with comparisons.
 * * upgrades: `range`, `delay`, `amount`, 'nearby', `xp` and `drops`.
