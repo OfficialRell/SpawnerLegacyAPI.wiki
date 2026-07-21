@@ -74,7 +74,7 @@ Filters:
 
 # Built-in filters
 
-Plugin already has all the spawner types as built-in filters (...).
+Plugin already has all the spawner types as built-in filters ([See types here](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values)).
 
 `UNIQUE` - only unique spawners (EMPTY, ARMOR_STAND, BOAT, CHEST_BOAT, ENDER_DRAGON, EXPERIENCE_BOTTLE, EXPERIENCE_ORB, GIANT, MINECART, MINECART_CHEST, MINECART_COMMAND, MINECART_FURNACE, MINECART_HOPPER, MINECART_SPAWNER, MINECART_TNT, ITEM).
 
