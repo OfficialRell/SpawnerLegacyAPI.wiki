@@ -121,6 +121,13 @@ Reloads plugin settings. Alternative: /sl update.
 > spawners - reloads all loaded spawners in all worlds<br>
 > recipes - reloads crafting file
 
+### /sl reset
+
+* /sl reset [batches*] [interval*]
+> batches - amount of location files to remove at a run (should not be large, less than 5)
+
+> interval - ticks per each run (should be at least 20)
+
 ### Command arguments
 
 * ? - optional argument
