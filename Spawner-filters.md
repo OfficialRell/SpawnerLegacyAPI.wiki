@@ -12,7 +12,7 @@
 * If no custom filter matches, the plugin falls back to `DEFAULT` value.
 * Filters with no valid conditions are ignored.
 
-# settings
+# Settings
 
 * `priority` - filter priority (0 if unset).
 
