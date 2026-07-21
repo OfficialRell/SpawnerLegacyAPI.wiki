@@ -69,6 +69,8 @@ Filters:
 # Built-in filters
 
 Plugin already has all the spawner types as built-in filters:
+|||||||
+|---|---|---|---|---|---|
 |EMPTY|ALLAY|ARMADILLO|ARMOR_STAND|AXOLOTL|BAT|
 |BEE|BLAZE|BOAT|BOGGED|BREEZE|CAMEL|
 |CAMEL_HUSK|CAT|CAVE_SPIDER|CHEST_BOAT|CHICKEN|COD|
