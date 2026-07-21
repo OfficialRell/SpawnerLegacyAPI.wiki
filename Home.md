@@ -1,7 +1,7 @@
 # About:
 
-$\color{orange}\text{SpawnerLegacy}$ is a premium plugin that allows server owners to add custom spawners to their servers.<br>
-<br>
+$\color{orange}\text{SpawnerLegacy}$ is a premium plugin that allows server owners to add custom spawners to their servers.
+
 ## Features:
 
 *  spawner upgrades:
@@ -32,6 +32,9 @@ $\color{orange}\text{SpawnerLegacy}$ is a premium plugin that allows server owne
 * spawner shops:
 * * buy shop - allow players to purchase spawners
 * * sell shop - allow players to sell their spawners
+* entity metadata:
+* * create metadata that changes entities upon spawning
+* * create custom item spawners
 
 ## Files
 
@@ -44,4 +47,4 @@ $\color{orange}\text{SpawnerLegacy}$ is a premium plugin that allows server owne
 * tools.yml - define custom tools (crowbar)
 * modifiers.yml - define custom spawner modifiers that players can apply to spawners in-game
 * crafting.yml - define custom spawner crafting recipes that player can craft (/spawnercraft)
-* metadata.yml - define spawner metadata to spawn custom entities
+* metadata.yml - define spawner metadata to spawn custom entities and custom items
