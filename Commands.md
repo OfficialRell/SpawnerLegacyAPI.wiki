@@ -124,8 +124,7 @@ Reloads plugin settings. Alternative: /sl update.
 ### /sl reset
 
 * /sl reset [batches*] [interval*]
-> batches - amount of location files to remove at a run (should not be large, less than 5)
-
+> batches - amount of location files to remove at a run (should not be large, less than 5)<br>
 > interval - ticks per each run (should be at least 20)
 
 ### Command arguments
