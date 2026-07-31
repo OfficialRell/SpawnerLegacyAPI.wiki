@@ -291,7 +291,7 @@ Modifiers:
       - "<gray>Chance: %chance%%"
       - ""
       - "<yellow>Requires spawner level %required_level%"
-      - "<yellow>Only applies to Zombies and Skeletons"
+      - "<yellow>Only applies to Zombies, Skeletons and Creepers"
       model: 0
       glint: true
 ```
