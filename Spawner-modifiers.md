@@ -89,7 +89,7 @@ requirements:
 ### Effect
 
 The effect section defines what the modifier does. The required fields vary by effect
-type — see [Effect Types](#effect-types) below.
+type — see [Effect types](#effect-types) below.
 
 ```yaml
 effect:
@@ -108,7 +108,7 @@ Modifies the maximum health of every mob that spawns from the spawner.
 ```yaml
 effect:
   type: EVALUATE_HEALTH
-  evaluate-type: <evaluate type>   # see Evaluate Types
+  evaluate-type: <evaluate type>   # see evaluate types
 ```
 
 _Parameters required when giving the modifier item:_
@@ -126,7 +126,7 @@ Modifies the attack damage of every mob that spawns from the spawner.
 ```yaml
 effect:
   type: EVALUATE_DAMAGE
-  evaluate-type: <evaluate type>   # see Evaluate Types
+  evaluate-type: <evaluate type>   # see evaluate types
 ```
 
 _Parameters required when giving the modifier item:_
@@ -144,7 +144,7 @@ Modifies the scale of every mob that spawns from the spawner.
 ```yaml
 effect:
   type: EVALUATE_SCALE
-  evaluate-type: <evaluate type>   # see Evaluate Types
+  evaluate-type: <evaluate type>   # see evaluate types
 ```
 
 _Parameters required when giving the modifier item:_
@@ -162,8 +162,8 @@ Modifies the value of one of the spawner's upgrades — for example, increasing 
 ```yaml
 effect:
   type: EVALUATE_UPGRADE
-  evaluate-type: <evaluate type>   # see Evaluate Types
-  upgrade-type: <upgrade type>     # see Upgrade Types
+  evaluate-type: <evaluate type>   # see evaluate types
+  upgrade-type: <upgrade type>     # see upgrade types
 ```
 
 _Parameters required when giving the modifier item:_
