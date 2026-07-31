@@ -50,7 +50,7 @@ Defines the modifier item that will be given to players.
 ```yaml
 item:
   material: PAPER
-  name: "<#ff0000-#ffbf00>Health reduction modifier <#bfffff>(-%value%%)"
+  name: "<#red-#ffbf00>Health reduction modifier <#bfffff>(-%value%%)"
   lore:
   - ""
   - "<#8fbfbf><!italic>Reduces mob health by %value% percent"
@@ -60,7 +60,7 @@ item:
 ```
 
 * `material` - item material type.
-* `name` -  display name, supports placeholders (see [Parameters & Placeholders](#parameters--placeholders)).
+* `name` -  display name, supports placeholders (see [Parameters and placeholders](#parameters-and-placeholders)).
 * `lore` - item description, supports placeholders.
 * `model` - custom model data value, set to `0` to disable.
 * `glint` - whether the item has enchantment glint
@@ -82,7 +82,7 @@ requirements:
 * `spawner-level` - minimum spawner level required before this modifier can be applied; a spawner's level equals the total number of upgrade levels across all of its upgrades (e.g. a spawner with no upgrades is level `0`; one level-up in each of the 6 upgrade types makes it level `6`). You can use * `%required_level%` placeholder in the item name or lore to display this number.
 * `spawner-types:`
   * `list` - list of spawner types this modifier can be applied to (e.g. `[ZOMBIE, SKELETON]`). Leave empty (`[]`) to allow all types.
-  * `invert` - when `false` (default), `list` is a **whitelist** — only the listed types are allowed; when `true`, `list` becomes a **blacklist** — the listed types are blocked.
+  * `invert` - when `false` (default), `list` is a whitelist; when `true`, `list` becomes a blacklist.
 
 ---
 
@@ -184,7 +184,7 @@ effect:
 
 _Parameters required when giving the modifier item:_
 
-* `duration` - how long the potion effect lasts, in **ticks** (20 ticks = 1 second); use `#infinite` for an infinite duration; must be greater than `0`.
+* `duration` - how long the potion effect lasts, in ticks (20 ticks = 1 second); use `#infinite` for an infinite duration; must be greater than `0`.
 * `amplifier` - strength level of the effect (e.g. `1` = level I, `2` = level II); must be greater than `0`.
 * `usage` - how many times this modifier activates before stopping. use `#infinite` for unlimited; must be greater than `0`.
 * `chance` - activation chance per spawn (1–100).
@@ -225,9 +225,9 @@ Used only by the `EVALUATE_UPGRADE` effect to choose which upgrade stat is affec
 
 ## Parameters and placeholders
 
-When a modifier item is given to a player via a command, the command includes **parameter values**
+When a modifier item is given to a player via a command, the command includes parameter values
 (e.g. the health reduction amount or number of usages). These values can be displayed in the item's
-`name` and `lore` using placeholders surrounded by `%`.
+`name` and `lore` using placeholders.
 
 | Placeholder | Description | Used by |
 |-------------|-------------|---------|
