@@ -4,7 +4,7 @@ value of a spawner upgrade. Each modifier is configured in the `modifiers.yml` f
 
 Modifiers can be applied to a spawner in the upgrade GUI by clicking on the modifier in the bottom inventory. Modifiers can be removed by clicking on the modifier item in the upgrade GUI.
 
-A modifier stays active on the spawner until it runs out of **usages** (if a usage limit is set),
+A modifier stays active on the spawner until it runs out of usages (if a usage limit is set),
 or until the player removes it.
  
 ---
@@ -37,7 +37,7 @@ Modifiers:
 ### Display name
  
 ```yaml
-display: "<#ff0000-#ffbf00>Health reduction"
+display: "<red-#ffbf00>Health reduction"
 ```
  
 A name shown to players when they apply or remove the modifier.
@@ -197,14 +197,14 @@ effect:
  
 The `evaluate-type` field controls **how** the `value` is applied to the base stat.
  
-\| Type \| Description \|
-\|------\|-------------\|
-\| `ADD` \| Adds `value` directly to the base value. \|
-\| `SUBTRACT` \| Subtracts `value` from the base value. \|
-\| `MULTIPLY` \| Multiplies the base value by `value`. \|
-\| `DEVIDE` \| Divides the base value by `value`. \|
-\| `ADD_PERCENT` \| Adds `value`% of the base value to the base value. \|
-\| `SUBTRACT_PERCENT` \| Subtracts `value`% of the base value from the base value. \|
+| Type | Description |
+|------|-------------|
+| `ADD` | Adds `value` directly to the base value. |
+| `SUBTRACT` | Subtracts `value` from the base value. |
+| `MULTIPLY` | Multiplies the base value by `value`. |
+| `DEVIDE` | Divides the base value by `value`. |
+| `ADD_PERCENT` | Adds `value`% of the base value to the base value. |
+| `SUBTRACT_PERCENT` | Subtracts `value`% of the base value from the base value. |
  
 **Example:** If a mob's base health is `20` and `evaluate-type` is `SUBTRACT_PERCENT` with `value`
 set to `50`, the mob spawns with `10` health.
@@ -215,14 +215,14 @@ set to `50`, the mob spawns with `10` health.
  
 Used only by the `EVALUATE_UPGRADE` effect to choose which upgrade stat is affected.
  
-\| Type \| Description \|
-\|------\|-------------\|
-\| `RANGE` \| The range within which a player must be for the spawner to activate. \|
-\| `DELAY` \| The delay between spawner spawn cycles. \|
-\| `AMOUNT` \| The number of entities spawned per cycle. \|
-\| `NEARBY` \| The maximum number of nearby entities before spawning is suppressed. \|
-\| `XP` \| The percentage increase in XP dropped. \|
-\| `DROPS` \| The percentage increase in item drops. \|
+| Type | Description |
+|------|-------------|
+| `RANGE` | The range within which a player must be for the spawner to activate. |
+| `DELAY` | The delay between spawner spawn cycles. |
+| `AMOUNT` | The number of entities spawned per cycle. |
+| `NEARBY` | The maximum number of nearby entities before spawning is suppressed. |
+| `XP` | The percentage increase in XP dropped. |
+| `DROPS` | The percentage increase in item drops. |
  
 ---
  
@@ -232,14 +232,14 @@ When a modifier item is given to a player via a command, the command includes **
 (e.g. the health reduction amount or number of usages). These values can be displayed in the item's
 `name` and `lore` using placeholders surrounded by `%`.
  
-\| Placeholder \| Description \| Used by \|
-\|-------------\|-------------\|---------\|
-\| `%value%` \| The main modifier value (e.g. percentage or flat amount). \| All evaluate effects \|
-\| `%usage%` \| The number of activations remaining. Displays ∞ when set to infinite. \| All effects with usage \|
-\| `%chance%` \| The activation chance percentage. \| All effects with chance \|
-\| `%duration%` \| The potion effect duration in seconds. Displays ∞ when infinite. \| `GIVE_POTION` \|
-\| `%amplifier%` \| The potion effect level. \| `GIVE_POTION` \|
-\| `%required_level%` \| The minimum spawner level required to apply this modifier. \| All modifiers \|
+| Placeholder | Description | Used by |
+|-------------|-------------|---------|
+| `%value%` | The main modifier value (e.g. percentage or flat amount). | All evaluate effects |
+| `%usage%` | The number of activations remaining. Displays ∞ when set to infinite. | All effects with usage |
+| `%chance%` | The activation chance percentage. | All effects with chance |
+| `%duration%` | The potion effect duration in seconds. Displays ∞ when infinite. | `GIVE_POTION` |
+| `%amplifier%` | The potion effect level. | `GIVE_POTION` |
+| `%required_level%` | The minimum spawner level required to apply this modifier. | All modifiers |
 
 **Note!** That some placeholders will display regular numbers, but for some you might want to display Roman numerals and it can be done by adding `:r` after the placeholder (e.g. `%amplifier:r%`).
  
