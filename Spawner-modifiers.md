@@ -8,7 +8,7 @@ A modifier stays active on the spawner until it runs out of usages (if a usage l
 
 ---
 
-## Creating a Modifier
+## Creating a modifier
 
 Every modifier is defined under the `Modifiers` section and is identified by a
 unique `key`.
@@ -99,7 +99,7 @@ effect:
 
 ---
 
-## Effect Types
+## Effect types
 
 ### EVALUATE\_HEALTH
 
