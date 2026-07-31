@@ -274,11 +274,11 @@ Modifiers:
     display: "<green>Poison spawner"
     effect:
       type: GIVE_POTION
-      potion-type: POISON
+      potion-type: poison
     requirements:
       spawner-level: 3
       spawner-types:
-        list: [ZOMBIE, SKELETON]
+        list: [ZOMBIE, SKELETON, CREEPER]
         invert: false
     item:
       material: FERMENTED_SPIDER_EYE
