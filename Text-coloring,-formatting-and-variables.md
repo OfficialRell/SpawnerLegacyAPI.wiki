@@ -53,8 +53,8 @@ Attributes:
 
 | Color | As light | As dark |
 | --- | --- | --- |
-| $\color{#000000}\text{█}$ black `#000000` | $\color{#808080}\text{█}$ `#808080` | $\color{#000000}\text{█}$ `#000000` |
-| $\color{#ffffff}\text{█}$ white `#ffffff` | $\color{#ffffff}\text{█}$ `#ffffff` | $\color{#808080}\text{█}$ `#808080` |
+| $\color{#000000}\text{█}$ black `#000000` | - | - |
+| $\color{#ffffff}\text{█}$ white `#ffffff` | - | - |
 | $\color{#ff0000}\text{█}$ red `#ff0000` | $\color{#ff8080}\text{█}$ `#ff8080` | $\color{#7f0000}\text{█}$ `#7f0000` |
 | $\color{#00ff00}\text{█}$ green `#00ff00` | $\color{#80ff80}\text{█}$ `#80ff80` | $\color{#007f00}\text{█}$ `#007f00` |
 | $\color{#0000ff}\text{█}$ blue `#0000ff` | $\color{#8080ff}\text{█}$ `#8080ff` | $\color{#00007f}\text{█}$ `#00007f` |
