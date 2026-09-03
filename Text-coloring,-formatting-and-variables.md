@@ -55,22 +55,22 @@ Attributes:
 | --- | --- | --- |
 | $\color{#000000}\text{█}$ black `#000000` | - | - |
 | $\color{#ffffff}\text{█}$ white `#ffffff` | - | - |
-| $\color{#ff0000}\text{█}$ red `#ff0000` | $\color{#ff8080}\text{█}$ `#ff8080` | $\color{#7f0000}\text{█}$ `#7f0000` |
-| $\color{#00ff00}\text{█}$ green `#00ff00` | $\color{#80ff80}\text{█}$ `#80ff80` | $\color{#007f00}\text{█}$ `#007f00` |
-| $\color{#0000ff}\text{█}$ blue `#0000ff` | $\color{#8080ff}\text{█}$ `#8080ff` | $\color{#00007f}\text{█}$ `#00007f` |
-| $\color{#ffff00}\text{█}$ yellow `#ffff00` | $\color{#ffff80}\text{█}$ `#ffff80` | $\color{#7f7f00}\text{█}$ `#7f7f00` |
-| $\color{#ff00ff}\text{█}$ purple `#ff00ff` | $\color{#ff80ff}\text{█}$ `#ff80ff` | $\color{#7f007f}\text{█}$ `#7f007f` |
-| $\color{#ff8000}\text{█}$ orange `#ff8000` | $\color{#ffbf80}\text{█}$ `#ffbf80` | $\color{#7f4000}\text{█}$ `#7f4000` |
-| $\color{#ffbf00}\text{█}$ gold `#ffbf00` | $\color{#ffdf80}\text{█}$ `#ffdf80` | $\color{#7f5f00}\text{█}$ `#7f5f00` |
-| $\color{#ff0080}\text{█}$ magenta `#ff0080` | $\color{#ff80bf}\text{█}$ `#ff80bf` | $\color{#7f0040}\text{█}$ `#7f0040` |
-| $\color{#00ffff}\text{█}$ aqua `#00ffff` | $\color{#80ffff}\text{█}$ `#80ffff` | $\color{#007f7f}\text{█}$ `#007f7f` |
-| $\color{#8000ff}\text{█}$ lilac `#8000ff` | $\color{#bf80ff}\text{█}$ `#bf80ff` | $\color{#40007f}\text{█}$ `#40007f` |
-| $\color{#80ff00}\text{█}$ lime `#80ff00` | $\color{#bfff80}\text{█}$ `#bfff80` | $\color{#407f00}\text{█}$ `#407f00` |
-| $\color{#00ff80}\text{█}$ mint `#00ff80` | $\color{#80ffbf}\text{█}$ `#80ffbf` | $\color{#007f40}\text{█}$ `#007f40` |
-| $\color{#0080ff}\text{█}$ sky `#0080ff` | $\color{#80bfff}\text{█}$ `#80bfff` | $\color{#00407f}\text{█}$ `#00407f` |
+| $\color{#ff0000}\text{█}$ red `#ff0000` | $\color{#ff8080}\text{█}$ `#ff8080` | $\color{#800000}\text{█}$ `#800000` |
+| $\color{#00ff00}\text{█}$ green `#00ff00` | $\color{#80ff80}\text{█}$ `#80ff80` | $\color{#008000}\text{█}$ `#008000` |
+| $\color{#0000ff}\text{█}$ blue `#0000ff` | $\color{#8080ff}\text{█}$ `#8080ff` | $\color{#000080}\text{█}$ `#000080` |
+| $\color{#ffff00}\text{█}$ yellow `#ffff00` | $\color{#ffff80}\text{█}$ `#ffff80` | $\color{#808000}\text{█}$ `#808000` |
+| $\color{#ff00ff}\text{█}$ purple `#ff00ff` | $\color{#ff80ff}\text{█}$ `#ff80ff` | $\color{#800080}\text{█}$ `#800080` |
+| $\color{#ff8000}\text{█}$ orange `#ff8000` | $\color{#ffc080}\text{█}$ `#ffc080` | $\color{#804000}\text{█}$ `#804000` |
+| $\color{#ffbf00}\text{█}$ gold `#ffbf00` | $\color{#ffdf80}\text{█}$ `#ffdf80` | $\color{#806000}\text{█}$ `#806000` |
+| $\color{#ff0080}\text{█}$ magenta `#ff0080` | $\color{#ff80c0}\text{█}$ `#ff80c0` | $\color{#800040}\text{█}$ `#800040` |
+| $\color{#00ffff}\text{█}$ aqua `#00ffff` | $\color{#80ffff}\text{█}$ `#80ffff` | $\color{#008080}\text{█}$ `#008080` |
+| $\color{#8000ff}\text{█}$ lilac `#8000ff` | $\color{#c080ff}\text{█}$ `#c080ff` | $\color{#400080}\text{█}$ `#400080` |
+| $\color{#80ff00}\text{█}$ lime `#80ff00` | $\color{#c0ff80}\text{█}$ `#c0ff80` | $\color{#408000}\text{█}$ `#408000` |
+| $\color{#00ff80}\text{█}$ mint `#00ff80` | $\color{#80ffc0}\text{█}$ `#80ffc0` | $\color{#008040}\text{█}$ `#008040` |
+| $\color{#0080ff}\text{█}$ sky `#0080ff` | $\color{#80c0ff}\text{█}$ `#80c0ff` | $\color{#004080}\text{█}$ `#004080` |
 | $\color{#bfbfbf}\text{█}$ silver `#bfbfbf` | $\color{#dfdfdf}\text{█}$ `#dfdfdf` | $\color{#606060}\text{█}$ `#606060` |
-| $\color{#808080}\text{█}$ gray `#808080` | $\color{#bfbfbf}\text{█}$ `#bfbfbf` | $\color{#404040}\text{█}$ `#404040` |
-| $\color{#00ffbf}\text{█}$ cyan `#00ffbf` | $\color{#80ffdf}\text{█}$ `#80ffdf` | $\color{#007f5f}\text{█}$ `#007f5f` |
+| $\color{#808080}\text{█}$ gray `#808080` | $\color{#c0c0c0}\text{█}$ `#c0c0c0` | $\color{#404040}\text{█}$ `#404040` |
+| $\color{#00ffbf}\text{█}$ cyan `#00ffbf` | $\color{#80ffdf}\text{█}$ `#80ffdf` | $\color{#008060}\text{█}$ `#008060` |
 
 Note, that when using the light or dark version of the color you must always use an underscore `_` (e.g. `light_red`, `dark_green`)
 
