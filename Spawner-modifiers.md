@@ -73,172 +73,169 @@ Requirements control which spawners a modifier can be applied to.
 
 ```yaml
 requirements:
-  spawner-level: 0
+  spawner-level:
+    level: 0
+    ignore: []
   spawner-types:
     list: []
-    invert: false
+    exclude: false
 ```
 
-* `spawner-level` - minimum spawner level required before this modifier can be applied; a spawner's level equals the total number of upgrade levels across all of its upgrades (e.g. a spawner with no upgrades is level `0`; one level-up in each of the 6 upgrade types makes it level `6`). You can use * `%required_level%` placeholder in the item name or lore to display this number.
+* `spawner-level`:
+  * `level` - minimum spawner level required before this modifier can be applied; a spawner's level equals the total number of upgrade levels across all of its upgrades, except ignored ones (e.g. a spawner with no upgrades is level `0`; one level-up in each of the 6 upgrade types makes it level `6`). You can use * `%required_level%` placeholder in the item name or lore to display this number.
+  * ignore - list of upgrade types that will not count towards the required level (e.g. `[DELAY, NEARBY]`); Leave empty (`[]`) to allow all upgrade types.
 * `spawner-types:`
-  * `list` - list of spawner types this modifier can be applied to (e.g. `[ZOMBIE, SKELETON]`). Leave empty (`[]`) to allow all types.
-  * `invert` - when `false` (default), `list` is a whitelist; when `true`, `list` becomes a blacklist.
+  * `list` - list of spawner types this modifier can be applied to (e.g. `[ZOMBIE, SKELETON]`); Leave empty (`[]`) to allow all spawner types.
+  * `exclude` - when `true` the `list` becomes a blacklist.
 
 ---
 
 ### Effect
 
-The effect section defines what the modifier does. The required fields vary by effect
-type — see [Effect types](#effect-types) below.
+The effect section defines what the modifier does. The required fields vary by effects — see [built-in effects](#built-in-effects) below.
 
 ```yaml
 effect:
-  type: EVALUATE_HEALTH
+  id: change-attribute
+  attribute: health
   evaluate-type: SUBTRACT_PERCENT
 ```
 
 ---
 
-## Effect types
+## Built-in effects
 
-### EVALUATE\_HEALTH
-
-Modifies the maximum health of every mob that spawns from the spawner.
-
-```yaml
-effect:
-  type: EVALUATE_HEALTH
-  evaluate-type: <evaluate type>   # see evaluate types
-```
-
-_Parameters required when giving the modifier item:_
-
-* `value` - amount to apply (must be greater than `0`).
+_Parameters required when giving a modifier item for all effects:_
 * `usage` - how many times this modifier activates before it stops working; use `#infinite` for unlimited activations.
 * `chance` - chance (1–100) that the modifier activates each time a mob spawns; use `100` for it to always activate.
 
----
+### change-attribute
 
-### EVALUATE\_DAMAGE
-
-Modifies the attack damage of every mob that spawns from the spawner.
+Modifies a specific attribute of spawner summoned mobs.
 
 ```yaml
 effect:
-  type: EVALUATE_DAMAGE
-  evaluate-type: <evaluate type>   # see evaluate types
+  type: change-attribute
+  attribute: <attribute>
+  evaluate-type: <evaluate type>
 ```
+See [evaluate types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#evaluate-types)
 
-_Parameters required when giving the modifier item:_
+_Parameters required when giving a modifier item:_
 
 * `value` - amount to apply (must be greater than `0`).
-* `usage` - how many times this modifier activates before it stops working; use `#infinite` for unlimited activations.
-* `chance` - chance (1–100) that the modifier activates each time a mob spawns; use `100` for it to always activate.
 
 ---
 
-### EVALUATE\_SCALE
+### change-upgrade
 
-Modifies the scale of every mob that spawns from the spawner.
-
-```yaml
-effect:
-  type: EVALUATE_SCALE
-  evaluate-type: <evaluate type>   # see evaluate types
-```
-
-_Parameters required when giving the modifier item:_
-
-* `value` - amount to apply (must be greater than `0`).
-* `usage` - how many times this modifier activates before it stops working; use `#infinite` for unlimited activations.
-* `chance` - chance (1–100) that the modifier activates each time a mob spawns; use `100` for it to always activate.
-
----
-
-### EVALUATE\_UPGRADE
-
-Modifies the value of one of the spawner's upgrades — for example, increasing the spawn range or decreasing the spawn delay. This modifier does not use `usage` or `chance`.
+Modifies the value of one of the spawner's upgrades — for example, increasing the spawn range or decreasing the spawn delay.
 
 ```yaml
 effect:
-  type: EVALUATE_UPGRADE
-  evaluate-type: <evaluate type>   # see evaluate types
-  upgrade-type: <upgrade type>     # see upgrade types
+  id: change-upgrade
+  evaluate-type: <evaluate type>
+  upgrade-type: <upgrade type>
 ```
+See [evaluate types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#evaluate-types) and [upgrade types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#upgrade-types)
 
-_Parameters required when giving the modifier item:_
+_Parameters required when giving a modifier item:_
 
 * `value` - amount to apply to the upgrade value (must be greater than `0`).
 
 ---
 
-### GIVE\_POTION
+### apply-effect
 
-Applies a potion effect to every mob that spawns from the spawner.
+Applies a potion effect to spawner summoned mobs.
 
 ```yaml
 effect:
-  type: GIVE_POTION
+  id: apply-effect
   potion-type: <potion type>   # e.g. poison, slowness, strength
 ```
 
-_Parameters required when giving the modifier item:_
+_Parameters required when giving a modifier item:_
 
 * `duration` - how long the potion effect lasts, in ticks (20 ticks = 1 second); use `#infinite` for an infinite duration; must be greater than `0`.
 * `amplifier` - strength level of the effect (e.g. `1` = level I, `2` = level II); must be greater than `0`.
-* `usage` - how many times this modifier activates before stopping. use `#infinite` for unlimited; must be greater than `0`.
-* `chance` - activation chance per spawn (1–100).
+* `ambient` - should the effect be ambient (more and slightly translucent).
+* `particles` - should the effect produce particles.
 
 ---
 
-## Evaluate types
+### disable-ai
 
-The `evaluate-type` field controls how the `value` is applied to the base stat.
+Disables the ai of spawner summoned mobs (unable to move or attack, but can be pushed).
 
-| Type | Description |
-|------|-------------|
-| `ADD` | Adds `value` directly to the base value. |
-| `SUBTRACT` | Subtracts `value` from the base value. |
-| `MULTIPLY` | Multiplies the base value by `value`. |
-| `DEVIDE` | Divides the base value by `value`. |
-| `ADD_PERCENT` | Adds `value`% of the base value to the base value. |
-| `SUBTRACT_PERCENT` | Subtracts `value`% of the base value from the base value. |
+```yaml
+effect:
+  id: disable-ai
+```
 
-_Example: If a mob's base health is `20` and `evaluate-type` is `SUBTRACT_PERCENT` with `value` set to `50`, the mob spawns with `10` health._
+_No additional parameters required_
 
 ---
 
-## Upgrade types
+### set-fire
 
-Used only by the `EVALUATE_UPGRADE` effect to choose which upgrade stat is affected.
+Set spawner summoned mobs on fire.
 
-| Type | Description |
-|------|-------------|
-| `RANGE` | The range within which a player must be for the spawner to activate. |
-| `DELAY` | The delay between spawner spawn cycles. |
-| `AMOUNT` | The number of entities spawned per cycle. |
-| `NEARBY` | The maximum number of nearby entities before spawning is suppressed. |
-| `XP` | The percentage increase in XP dropped. |
-| `DROPS` | The percentage increase in item drops. |
+```yaml
+effect:
+  id: set-fire
+```
+
+_Parameters required when giving a modifier item:_
+
+* `ticks` - how long the fire will last, in ticks (20 ticks = 1 second)
+
+---
+
+### set-silent
+
+Sets spawner summoned mobs silent.
+
+```yaml
+effect:
+  id: set-silent
+```
+
+_No additional parameters required_
+
+---
+
+### set-glowing
+
+Sets spawner summoned mobs have a glowing effect.
+
+```yaml
+effect:
+  id: set-glowing
+```
+
+_No additional parameters required_
 
 ---
 
 ## Parameters and placeholders
 
 When a modifier item is given to a player via a command, the command includes parameter values
-(e.g. the health reduction amount or number of usages). These values can be displayed in the item's
+(e.g. the value reduction amount or number of usages). These values can be displayed in the item's
 `name` and `lore` using placeholders.
 
-| Placeholder | Description | Used by |
-|-------------|-------------|---------|
-| `%value%` | The main modifier value (e.g. percentage or flat amount). | All evaluate effects |
-| `%usage%` | The number of activations remaining. Displays ∞ when set to infinite. | All effects with usage |
-| `%chance%` | The activation chance percentage. | All effects with chance |
-| `%duration%` | The potion effect duration in seconds. Displays ∞ when infinite. | `GIVE_POTION` |
-| `%amplifier%` | The potion effect level. | `GIVE_POTION` |
-| `%required_level%` | The minimum spawner level required to apply this modifier. | All modifiers |
+| Placeholder | Description |
+|-------------|-------------|
+| `%usage%` | number of activations remaining. Displays ∞ when set to infinite |
+| `%chance%` | activation chance percentage |
+| `%value%` | effect value (e.g. percentage or flat amount) |
+| `%duration%` | potion effect duration in seconds. Displays ∞ when set to infinite |
+| `%amplifier%` | potion effect level |
+| `%ambient%` | `true` or `false` |
+| `%particles%` | `true` or `false` |
+| `%required_level%` | minimum spawner level required to apply this modifier |
 
-_Note! That some placeholders will display regular numbers, but for some you might want to display Roman numerals and it can be done by adding `:r` after the placeholder (e.g. `%amplifier:r%`)._
+_Note! That some placeholders will display regular numbers, but for some you might want to display Roman numerals, that can be done by adding `:r` after the placeholder (e.g. `%amplifier:r%`), and for values that use ticks you might want to display seconds, that can be my adding `:sn` after the placeholder (e.g. `%duration:s0%`) where `n` is the decimal points._
 
 ---
 
@@ -252,13 +249,9 @@ Modifiers:
   health_reduction:
     display: "<red>Health reduction"
     effect:
-      type: EVALUATE_HEALTH
+      id: change-attribute
+      attribute: health
       evaluate-type: SUBTRACT_PERCENT
-    requirements:
-      spawner-level: 0
-      spawner-types:
-        list: []
-        invert: false
    item:
      material: PAPER
      name: "<red>Health reduction <gray>(-%value%%)"
@@ -273,19 +266,20 @@ Modifiers:
   poison_spawner:
     display: "<green>Poison spawner"
     effect:
-      type: GIVE_POTION
+      id: apply-effect
       potion-type: poison
     requirements:
-      spawner-level: 3
+      spawner-level:
+        level: 3
       spawner-types:
         list: [ZOMBIE, SKELETON, CREEPER]
-        invert: false
     item:
       material: FERMENTED_SPIDER_EYE
       name: "<green>Poison modifier <gray>(Poison %amplifier:r%)"
       lore:
       - ""
-      - "<gray>Applies Poison %amplifier:r% for %duration%s"
+# have to use %duration:s0% with the ':s0' to convert ticks into seconds, with no decimal point
+      - "<gray>Applies Poison %amplifier:r% for %duration:s0%s"
       - "<gray>to each spawned mob."
       - "<gray>Usages: %usage%"
       - "<gray>Chance: %chance%%"
