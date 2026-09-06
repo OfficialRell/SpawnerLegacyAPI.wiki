@@ -166,3 +166,93 @@ _Example: If base value is `20` and `evaluate-type` is `SUBTRACT_PERCENT` with `
 * NEARBY - maximum number of nearby entities before summoning is suppressed.
 * XP - percentage increase in XP dropped.
 * DROPS - percentage increase in item drops.
+
+# Potion effect types
+
+Keys of all vanilla Minecraft potion types that should be used when setting a value in any of the configuration files.
+
+* speed
+* slowness
+* haste
+* mining_fatigue
+* strength
+* instant_health
+* instant_damage
+* jump_boost
+* nausea
+* regeneration
+* resistance
+* fire_resistance
+* water_breathing
+* invisibility
+* blindness
+* night_vision
+* hunger
+* weakness
+* poison
+* wither
+* health_boost
+* absorption
+* saturation
+* glowing
+* levitation
+* luck
+* unluck
+* slow_falling
+* conduit_power
+* dolphins_grace
+* bad_omen
+* hero_of_the_village
+* darkness
+* trial_omen
+* raid_omen
+* wind_charged
+* weaving
+* oozing
+* infested
+* breath_of_the_nautilus
+
+# Attributes
+
+Keys of all vanilla Minecraft attributes that should be used when setting a value in any of the configuration files.
+
+* max_health
+* follow_range
+* knockback_resistance
+* movement_speed
+* flying_speed
+* attack_damage
+* attack_knockback
+* attack_speed
+* armor
+* armor_toughness
+* fall_damage_multiplier
+* luck
+* max_absorption
+* safe_fall_distance
+* scale
+* step_height
+* gravity
+* jump_strength
+* burning_time
+* camera_distance
+* explosion_knockback_resistance
+* movement_efficiency
+* oxygen_bonus
+* water_movement_efficiency
+* tempt_range
+* block_interaction_range
+* entity_interaction_range
+* block_break_speed
+* mining_efficiency
+* sneaking_speed
+* submerged_mining_speed
+* sweeping_damage_ratio
+* spawn_reinforcements
+* waypoint_transmit_range
+* waypoint_receive_range
+* air_drag_modifier
+* below_name_distance
+* bounciness
+* friction_modifier
+* name_tag_distance
