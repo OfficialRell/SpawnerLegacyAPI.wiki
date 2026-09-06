@@ -144,3 +144,25 @@ List of all spawner tags:
 
 API: [IGeneratorTags.class & Tag.class](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/spawner/IGeneratorTags.java)
 
+# Evaluate types
+
+Controls how the `value` is applied to the base value.
+
+* SET - sets `value` as the base value.
+* ADD - adds `value` directly to the base value.
+* SUBTRACT - subtracts `value` from the base value.
+* MULTIPLY - multiplies the base value by `value`.
+* DEVIDE - divides the base value by `value`.
+* ADD_PERCENT - adds `value`% of the base value to the base value.
+* SUBTRACT_PERCENT - subtracts `value`% of the base value from the base value.
+
+_Example: If base value is `20` and `evaluate-type` is `SUBTRACT_PERCENT` with `value` set to `50`, the result value will be `10`._
+
+# Upgrade types
+
+* RANGE - range within which a player must be for the spawner to activate.
+* DELAY - interval between spawner summon cycles.
+* AMOUNT - number of entities summoned per cycle.
+* NEARBY - maximum number of nearby entities before summoning is suppressed.
+* XP - percentage increase in XP dropped.
+* DROPS - percentage increase in item drops.
