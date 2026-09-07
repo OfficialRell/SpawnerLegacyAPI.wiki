@@ -119,7 +119,7 @@ effect:
   attribute: <attribute>
   evaluate-type: <evaluate type>
 ```
-See [evaluate types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#evaluate-types)
+See [attributes](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#attributes) and [evaluate types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#evaluate-types).
 
 _Parameters required when giving a modifier item:_
 
@@ -137,7 +137,7 @@ effect:
   evaluate-type: <evaluate type>
   upgrade-type: <upgrade type>
 ```
-See [evaluate types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#evaluate-types) and [upgrade types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#upgrade-types)
+See [evaluate types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#evaluate-types) and [upgrade types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#upgrade-types).
 
 _Parameters required when giving a modifier item:_
 
@@ -154,6 +154,7 @@ effect:
   id: apply-effect
   potion-type: <potion type>   # e.g. poison, slowness, strength
 ```
+See [potion types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#potion-effect-types).
 
 _Parameters required when giving a modifier item:_
 
