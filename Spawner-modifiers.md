@@ -152,7 +152,7 @@ Applies a potion effect to spawner summoned mobs.
 ```yaml
 effect:
   id: apply-effect
-  potion-type: <potion type>   # e.g. poison, slowness, strength
+  potion-type: <potion type>
 ```
 See [potion types](https://github.com/OfficialRell/SpawnerLegacyAPI/wiki/Types-and-values#potion-effect-types).
 
