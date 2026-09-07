@@ -216,12 +216,12 @@ Keys of all vanilla Minecraft potion types that should be used when setting a va
 
 Keys of all vanilla Minecraft attributes that should be used when setting a value in any of the configuration files.
 
-* max_health
+* health or max_health
 * follow_range
 * knockback_resistance
 * movement_speed
 * flying_speed
-* attack_damage
+* attack or attack_damage
 * attack_knockback
 * attack_speed
 * armor
