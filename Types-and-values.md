@@ -142,7 +142,7 @@ List of all spawner tags:
 * TYPES_SELECT_DISABLE - disables type selection in spawner types GUI.
 * TYPES_PURCHASE_DISABLE - disables type purchasing in spawner types GUI.
 
-API: [IGeneratorTags.java& Tag.java](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/spawner/IGeneratorTags.java)
+API: [IGeneratorTags.java & Tag.java](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/spawner/IGeneratorTags.java)
 
 # Evaluate types
 
