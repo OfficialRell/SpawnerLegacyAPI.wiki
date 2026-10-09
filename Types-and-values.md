@@ -110,7 +110,7 @@ List of all spawner types:
 
 Note, that some types may not be present for you if the version does not support it.
 
-API: [SpawnerType.class](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/spawner/type/SpawnerType.java)
+API: [SpawnerType.java](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/spawner/type/SpawnerType.java)
 
 # Spawner tags
 
@@ -142,7 +142,7 @@ List of all spawner tags:
 * TYPES_SELECT_DISABLE - disables type selection in spawner types GUI.
 * TYPES_PURCHASE_DISABLE - disables type purchasing in spawner types GUI.
 
-API: [IGeneratorTags.class & Tag.class](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/spawner/IGeneratorTags.java)
+API: [IGeneratorTags.java& Tag.java](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/spawner/IGeneratorTags.java)
 
 # Evaluate types
 
@@ -158,6 +158,8 @@ Controls how the `value` is applied to the base value.
 
 _Example: If base value is `20` and `evaluate-type` is `SUBTRACT_PERCENT` with `value` set to `50`, the result value will be `10`._
 
+API: [EvaluateType.java](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/modifier/effect/EvaluateType.java)
+
 # Upgrade types
 
 * RANGE - range within which a player must be for the spawner to activate.
@@ -166,6 +168,8 @@ _Example: If base value is `20` and `evaluate-type` is `SUBTRACT_PERCENT` with `
 * NEARBY - maximum number of nearby entities before summoning is suppressed.
 * XP - percentage increase in XP dropped.
 * DROPS - percentage increase in item drops.
+
+API: [UpgradeType.java](https://github.com/OfficialRell/SpawnerLegacyAPI/blob/master/src/main/java/mc/rellox/spawnerlegacyapi/spawner/type/UpgradeType.java)
 
 # Potion effect types
 
