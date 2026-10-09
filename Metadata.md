@@ -196,9 +196,9 @@ Trigger values:
 
 ---
 
-## List of built-in traits
+## Built-in traits
 
-### Trait - attribute
+### attribute
 
 ```yaml
 traits:
@@ -228,7 +228,7 @@ Notes:
 
 ---
 
-### Trait - baby
+### baby
 
 ```yaml
 traits:
@@ -247,7 +247,7 @@ Notes:
 
 ---
 
-### Trait - effect
+### effect
 
 ```yaml
 traits:
@@ -269,7 +269,7 @@ Applies a potion effect to the spawned entity.
 
 ---
 
-### Trait - invulnerable
+### invulnerable
 
 ```yaml
 traits:
@@ -283,7 +283,7 @@ Sets whether the entity is invulnerable.
 
 ---
 
-### Trait - named
+### named
 
 ```yaml
 traits:
@@ -299,7 +299,7 @@ Sets the entity custom name.
 
 ---
 
-### Trait - silent
+### silent
 
 ```yaml
 traits:
@@ -313,7 +313,7 @@ Sets whether the entity is silent.
 
 ---
 
-### Trait - transform
+### transform
 
 ```yaml
 traits:
