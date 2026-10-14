@@ -19,51 +19,51 @@
 * `worlds` - list of world names the filter will apply to.
 * `worlds-exclude` - list of world names the filter will not apply to.
 * `natural`:
-* * `true` to apply only to natural spawners.
-* * `false` to apply only to player owned spawners.
+  * `true` to apply only to natural spawners.
+  * `false` to apply only to player owned spawners.
 * `types` - list of spawner types the filter will apply to.
 * `types-exclude` - list of spawner types the filter will not apply to.
 * `stack`:
-* * checks the spawner stack size.
-* * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
-* * example:
+  * checks the spawner stack size.
+  * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
+  * example:
 ```yaml
 stack: '>15' # only apply to spawners with stack size greater than 15
 ```
 * `tags`:
-* * list of spawner tags the filter will apply to.
-* * `#any` means any tagged spawner.
+  * list of spawner tags the filter will apply to.
+  * `#any` means any tagged spawner.
 * `tags-exclude`:
-* * list of spawner tags the filter will not apply to.
-* * `#any` means exclude all tagged spawners.
+  * list of spawner tags the filter will not apply to.
+  * `#any` means exclude all tagged spawners.
 * `metadata`:
-* * list of metadata keys the filter will apply to.
-* * `#any` means any spawner that has metadata.
+  * list of metadata keys the filter will apply to.
+  * `#any` means any spawner that has metadata.
 * `metadata-exclude`:
-* * list of metadata keys the filter will not apply to.
-* * `#any` means exclude all spawners that have metadata.
+  * list of metadata keys the filter will not apply to.
+  * `#any` means exclude all spawners that have metadata.
 * `upgrade-level`:
-* * checks total upgrade level with a comparison.
-* * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
-* * example:
+  * checks total upgrade level with a comparison.
+  * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
+  * example:
 ```yaml
 upgrade-level: '>=5' # only apply to spawners with total upgrade level greater than or equal to 5
 ```
 * upgrades.<upgrade>:
-* * checks individual upgrade levels with comparisons.
-* * upgrades: `range`, `delay`, `amount`, 'nearby', `xp` and `drops`.
-* * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
-* * example:
+  * checks individual upgrade levels with comparisons.
+  * upgrades: `range`, `delay`, `amount`, 'nearby', `xp` and `drops`.
+  * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
+  * example:
 ```yaml
 upgrades:
   delay: '<3' # less than 3
   amount: '!=2' # not 2
 ```
 * `sub-filters`:
-* * list of spawner filters.
-* * applies the filter only if any of the sub-filters match.
-* * this mostly should be used to group other filters for easier use.
-* * example:
+  * list of spawner filters.
+  * applies the filter only if any of the sub-filters match.
+  * this mostly should be used to group other filters for easier use.
+  * example:
 ```yaml
 Filters:
   FRIENDLY:
