@@ -22,11 +22,11 @@ Gradients support hex colors and mixing them with color tags.
 
 # Formats
 
-- bold: `<!bold>` or <!b>
-- italic: `<!italic>` or <!i>
-- underline: `<!underline>` or <!u>
-- strikethrough: `<!strikethrough>` or <!s>
-- obfuscated: `<!obfuscated>` or <!o>
+- bold: `<!bold>` or `<!b>`
+- italic: `<!italic>` or `<!i>`
+- underline: `<!underline>` or `<!u>`
+- strikethrough: `<!strikethrough>` or `<!s>`
+- obfuscated: `<!obfuscated>` or `<!o>`
 
 ---
 
