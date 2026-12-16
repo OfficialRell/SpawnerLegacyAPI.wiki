@@ -37,6 +37,7 @@ List of all spawner types:
 * EXPERIENCE_ORB
 * FOX
 * FROG
+* FROSTBITE
 * GHAST
 * GIANT
 * GLOW_SQUID
