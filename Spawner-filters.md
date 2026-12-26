@@ -49,7 +49,7 @@ stack: '>15' # only apply to spawners with stack size greater than 15
 ```yaml
 upgrade-level: '>=5' # only apply to spawners with total upgrade level greater than or equal to 5
 ```
-* upgrades.<upgrade>:
+* `upgrades.<upgrade>`:
   * checks individual upgrade levels with comparisons.
   * upgrades: `range`, `delay`, `amount`, 'nearby', `xp` and `drops`.
   * supported operators: `=`, `!=`, `>`, `<`, `>=`, `<=`.
